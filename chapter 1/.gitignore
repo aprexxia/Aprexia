@@ -1,0 +1,14 @@
+# Python environment and build output
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Generated Aprexia output
+dist/
+
+# Local test projects
+demo/
+mysite/
+testttt/

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Aprexia">
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="#1A1033"/>
+  <rect x="0.5" y="0.5" width="255" height="255" rx="55.5" fill="none" stroke="#3B2A5C" stroke-width="1"/>
+  <rect x="48" y="62" width="160" height="34" rx="17" fill="#C4B5FD"/>
+  <rect x="48" y="111" width="120" height="34" rx="17" fill="#EDE9FE"/>
+  <rect x="48" y="160" width="80" height="34" rx="17" fill="#EDE9FE"/>
+</svg>
