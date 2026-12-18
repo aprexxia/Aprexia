@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: aprexia
+Version: 0.1.0
+Summary: Aprexia: a simple UI language that compiles to HTML/CSS/JS
+Requires-Python: >=3.10
