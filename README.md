@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/aprexia-banner.svg" width="100%" alt="Aprexia banner">
+<img src="chap 1 (Setting Up the Toolchain)/assets/aprexia-banner.svg" width="100%" alt="Aprexia banner">
 
 ### Design interfaces in a few readable lines. Compile them to clean HTML.
 
