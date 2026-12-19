@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Aprexia: design interfaces in a few readable lines">
+  <rect width="1200" height="320" rx="24" fill="#1A1033"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#3B2A5C" stroke-width="1"/>
+  <!-- Icon, scaled up -->
+  <g transform="translate(120 80) scale(0.75)">
+    <rect x="0" y="0" width="256" height="256" rx="56" fill="#0F0A1F"/>
+    <rect x="0.5" y="0.5" width="255" height="255" rx="55.5" fill="none" stroke="#3B2A5C" stroke-width="1"/>
+    <rect x="48" y="62" width="160" height="34" rx="17" fill="#C4B5FD"/>
+    <rect x="48" y="111" width="120" height="34" rx="17" fill="#EDE9FE"/>
+    <rect x="48" y="160" width="80" height="34" rx="17" fill="#EDE9FE"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="450" y="160" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="96" font-weight="600" letter-spacing="-2" fill="#EDE9FE">aprexia</text>
+  <line x1="454" y1="190" x2="1080" y2="190" stroke="#3B2A5C" stroke-width="1.5"/>
+  <text x="454" y="232" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" letter-spacing="4" fill="#A78BFA">DESIGN INTERFACES IN FEWER LINES</text>
+</svg>
